@@ -8,7 +8,7 @@ JPEG画像を指定した最大ファイルサイズ以下に圧縮するPython�
 
 公開中のWebアプリ：
 
-https://masato824-ipegresizer.streamlit.app/
+https://ipegresizer-bfxbqsxxjmhfc727zrdkzr.streamlit.app/
 
 ### 主な機能
 
